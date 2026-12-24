@@ -15,6 +15,10 @@ public class ModItems {
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> PIZZA = ITEMS.register("pizza",
             () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> SOLARIUM_INGOT = ITEMS.register("solarium_ingot",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> RAW_SOLARIUM = ITEMS.register("raw_solarium",
+            () -> new Item(new Item.Properties()));
 
 
     public static void register(IEventBus eventBus)

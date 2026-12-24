@@ -1,7 +1,16 @@
 {
   "item.nilastestmod.bella": "Bella",
   "item.nilastestmod.pizza": "Pizza",
+  "item.nilastestmod.raw_solarium": "Raw Solarium",
+  "item.nilastestmod.solarium_ingot": "Solarium Ingot",
 
   "block.nilastestmod.pizza_block": "Pizza Block",
-  "block.nilastestmod.bella_block": "Bella Block"
+  "block.nilastestmod.bella_block": "Bella Block",
+  "block.nilastestmod.raw_solarium_block": "Block of Raw Solarium",
+  "block.nilastestmod.solarium_block": "Block of Solarium",
+  "block.nilastestmod.solarium_ore": "Solarium Ore",
+  "block.nilastestmod.deepslate_solarium_ore": "Deepslate_Solarium Ore",
+
+  "creativetab.nilastestmod.nilastestmod_items": "Nilas Test Mod Items",
+  "creativetab.nilastestmod.nilastestmod_block": "Nilas Test Mod Blocks"
 }

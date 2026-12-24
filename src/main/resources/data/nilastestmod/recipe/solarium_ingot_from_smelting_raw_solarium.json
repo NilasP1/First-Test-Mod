@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 1,
+  "group": "solarium",
+  "ingredient": {
+    "item": "nilastestmod:raw_solarium"
+  },
+  "result": {
+    "id": "nilastestmod:solarium_ingot"
+  }
+}

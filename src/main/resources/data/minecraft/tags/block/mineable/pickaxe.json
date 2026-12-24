@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "nilastestmod:solarium_block",
+    "nilastestmod:raw_solarium_block",
+    "nilastestmod:solarium_ore",
+    "nilastestmod:deepslate_solarium_ore"
+  ]
+}
