@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "nilastestmod:raw_solarium_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "nilastestmod:raw_solarium"
+  }
+}

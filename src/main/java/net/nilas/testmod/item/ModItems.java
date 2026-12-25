@@ -6,6 +6,7 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.nilas.testmod.NilasTestMod;
+import net.nilas.testmod.item.custom.SolariumExtractorItem;
 
 public class ModItems {
     public static final DeferredRegister<Item> ITEMS =
@@ -19,6 +20,12 @@ public class ModItems {
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> RAW_SOLARIUM = ITEMS.register("raw_solarium",
             () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> SOLARIUM_EXTRACTOR =
+            ITEMS.register("solarium_extractor",
+                    () -> new SolariumExtractorItem(
+                            new Item.Properties().durability(512)
+                    ));
 
 
     public static void register(IEventBus eventBus)

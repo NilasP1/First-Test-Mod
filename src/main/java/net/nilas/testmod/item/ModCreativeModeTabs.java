@@ -22,6 +22,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.PIZZA.get());
                         output.accept(ModItems.SOLARIUM_INGOT.get());
                         output.accept(ModItems.RAW_SOLARIUM.get());
+                        output.accept(ModItems.SOLARIUM_EXTRACTOR.get());
 
                     }).build());
 
