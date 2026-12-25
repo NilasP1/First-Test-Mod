@@ -12,6 +12,7 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.nilas.testmod.NilasTestMod;
+import net.nilas.testmod.block.custom.SolariumAltarBlock;
 import net.nilas.testmod.item.ModItems;
 
 import java.util.function.Supplier;
@@ -43,6 +44,21 @@ public class ModBlocks {
     public static final RegistryObject<Block> RAW_SOLARIUM_BLOCK = registerBlock("raw_solarium_block",
             () -> new Block(BlockBehaviour.Properties.of()
                     .strength(4f).requiresCorrectToolForDrops().sound(SoundType.COPPER)));
+
+    public static final RegistryObject<Block> SOLARIUM_ALTAR =
+            registerBlock("solarium_altar", () ->
+                    new SolariumAltarBlock(
+                            BlockBehaviour.Properties.of()
+                                    .strength(5f)
+                                    .requiresCorrectToolForDrops()
+                                    .sound(SoundType.COPPER)
+                                    .lightLevel(state ->
+                                            SolariumAltarBlock.getLightForStage(
+                                                    state.getValue(SolariumAltarBlock.LIGHT_STAGE)
+                                            )
+                                    )
+                    )
+            );
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block)

@@ -37,6 +37,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.SOLARIUM_BLOCK.get());
                         output.accept(ModBlocks.SOLARIUM_ORE.get());
                         output.accept(ModBlocks.DEEPSLATE_SOLARIUM_ORE.get());
+                        output.accept(ModBlocks.SOLARIUM_ALTAR.get());
 
                     }).build());
 

@@ -15,9 +15,15 @@ import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.nilas.testmod.block.ModBlocks;
+import net.nilas.testmod.block.entity.ModBlockEntities;
 import net.nilas.testmod.item.ModCreativeModeTabs;
 import net.nilas.testmod.item.ModItems;
 import org.slf4j.Logger;
+import net.nilas.testmod.menu.ModMenus;
+import net.minecraft.client.gui.screens.MenuScreens;
+import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
+import net.nilas.testmod.client.SolariumAltarScreen;
+import net.nilas.testmod.menu.ModMenus;
 
 // The value here should match an entry in the META-INF/mods.toml file
 @Mod(NilasTestMod.MOD_ID)
@@ -39,6 +45,8 @@ public class NilasTestMod
 
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
+        ModBlockEntities.register(modEventBus);
+        ModMenus.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
@@ -80,9 +88,13 @@ public class NilasTestMod
     public static class ClientModEvents
     {
         @SubscribeEvent
-        public static void onClientSetup(FMLClientSetupEvent event)
-        {
-
+        public static void onClientSetup(FMLClientSetupEvent event) {
+            event.enqueueWork(() ->
+                    MenuScreens.register(
+                            ModMenus.SOLARIUM_ALTAR_MENU.get(),
+                            SolariumAltarScreen::new
+                    )
+            );
         }
     }
 }

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "light_stage=0": {"model": "nilastestmod:block/solarium_altar"},
+    "light_stage=1": {"model": "nilastestmod:block/solarium_altar"},
+    "light_stage=2": {"model": "nilastestmod:block/solarium_altar"},
+    "light_stage=3": {"model": "nilastestmod:block/solarium_altar"},
+    "light_stage=4": {"model": "nilastestmod:block/solarium_altar"},
+    "light_stage=5": {"model": "nilastestmod:block/solarium_altar"},
+    "light_stage=6": {"model": "nilastestmod:block/solarium_altar"},
+    "light_stage=7": {"model": "nilastestmod:block/solarium_altar"},
+    "light_stage=8": {"model": "nilastestmod:block/solarium_altar"},
+    "light_stage=9": {"model": "nilastestmod:block/solarium_altar"},
+    "light_stage=10": {"model": "nilastestmod:block/solarium_altar"},
+    "light_stage=11": {"model": "nilastestmod:block/solarium_altar"},
+    "light_stage=12": {"model": "nilastestmod:block/solarium_altar"},
+    "light_stage=13": {"model": "nilastestmod:block/solarium_altar"},
+    "light_stage=14": {"model": "nilastestmod:block/solarium_altar"},
+    "light_stage=15": {"model": "nilastestmod:block/solarium_altar"}
+  }
+}
